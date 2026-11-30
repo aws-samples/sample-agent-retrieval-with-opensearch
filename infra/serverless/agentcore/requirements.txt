@@ -45,7 +45,7 @@ s3transfer==0.19.3
 six==1.17.0
 sse-starlette==3.6.0
 starlette==1.10.0
-strands-agents==1.64.0
+strands-agents==1.67.0
 typing-extensions==4.16.0
 typing-inspection==0.4.5
 urllib3==2.8.0
