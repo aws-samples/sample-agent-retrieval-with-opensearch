@@ -8,7 +8,7 @@ dependencies = [
     "requests==2.34.2",
     "boto3==1.44.4",
     "python-dotenv==1.2.3",
-    "certifi==2026.10.23",  # pulled in by requests; held at a release that has the fix for PYSEC-2026-4320
+    "certifi==2026.11.20",  # pulled in by requests; held at a release that has the fix for PYSEC-2026-4320
 ]
 
 [project.optional-dependencies]
